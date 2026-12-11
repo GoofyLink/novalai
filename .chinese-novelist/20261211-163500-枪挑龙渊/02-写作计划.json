@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "novelName": "镇玄司最野新人：开局一杆断枪挑黑龙",
+  "projectPath": "./.chinese-novelist/20261211-163500-枪挑龙渊",
+  "totalChapters": 20,
+  "minWordsPerChapter": 3000,
+  "createdAt": "2026-12-11T16:35:00+08:00",
+  "updatedAt": "2026-12-11T17:12:00+08:00",
+  "status": "completed",
+  "writingMode": "subagent-parallel",
+  "batchSize": 4,
+  "chapters": [
+    {
+      "chapterNumber": 1,
+      "title": "丁等废血",
+      "filePath": "第01章-丁等废血.md",
+      "status": "completed",
+      "wordCount": 6143,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    },
+    {
+      "chapterNumber": 2,
+      "title": "白玉京特招",
+      "filePath": "第02章-白玉京特招.md",
+      "status": "completed",
+      "wordCount": 4803,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    },
+    {
+      "chapterNumber": 3,
+      "title": "第九小队",
+      "filePath": "第03章-第九小队.md",
+      "status": "completed",
+      "wordCount": 5574,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    },
+    {
+      "chapterNumber": 4,
+      "title": "赤霄鸣啸",
+      "filePath": "第04章-赤霄鸣啸.md",
+      "status": "completed",
+      "wordCount": 5483,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    },
+    {
+      "chapterNumber": 5,
+      "title": "幽冥画舫",
+      "filePath": "第05章-幽冥画舫.md",
+      "status": "completed",
+      "wordCount": 5878,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    },
+    {
+      "chapterNumber": 6,
+      "title": "断水一枪",
+      "filePath": "第06章-断水一枪.md",
+      "status": "completed",
+      "wordCount": 5517,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    },
+    {
+      "chapterNumber": 7,
+      "title": "影龙截杀",
+      "filePath": "第07章-影龙截杀.md",
+      "status": "completed",
+      "wordCount": 4744,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    },
+    {
+      "chapterNumber": 8,
+      "title": "龙骨微光",
+      "filePath": "第08章-龙骨微光.md",
+      "status": "completed",
+      "wordCount": 5230,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    },
+    {
+      "chapterNumber": 9,
+      "title": "白骨梨园",
+      "filePath": "第09章-白骨梨园.md",
+      "status": "completed",
+      "wordCount": 5983,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    },
+    {
+      "chapterNumber": 10,
+      "title": "千面傀儡",
+      "filePath": "第10章-千面傀儡.md",
+      "status": "completed",
+      "wordCount": 6614,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    },
+    {
+      "chapterNumber": 11,
+      "title": "枪意破军",
+      "filePath": "第11章-枪意破军.md",
+      "status": "completed",
+      "wordCount": 5104,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    },
+    {
+      "chapterNumber": 12,
+      "title": "暗箭难防",
+      "filePath": "第12章-暗箭难防.md",
+      "status": "completed",
+      "wordCount": 6855,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    },
+    {
+      "chapterNumber": 13,
+      "title": "重返赤谷",
+      "filePath": "第13章-重返赤谷.md",
+      "status": "completed",
+      "wordCount": 5601,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    },
+    {
+      "chapterNumber": 14,
+      "title": "寒玉折扇",
+      "filePath": "第14章-寒玉折扇.md",
+      "status": "completed",
+      "wordCount": 5187,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    },
+    {
+      "chapterNumber": 15,
+      "title": "三百忠魂",
+      "filePath": "第15章-三百忠魂.md",
+      "status": "completed",
+      "wordCount": 4680,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    },
+    {
+      "chapterNumber": 16,
+      "title": "枪斩影龙",
+      "filePath": "第16章-枪斩影龙.md",
+      "status": "completed",
+      "wordCount": 6245,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    },
+    {
+      "chapterNumber": 17,
+      "title": "血染天京",
+      "filePath": "第17章-血染天京.md",
+      "status": "completed",
+      "wordCount": 6765,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    },
+    {
+      "chapterNumber": 18,
+      "title": "闯白玉京",
+      "filePath": "第18章-闯白玉京.md",
+      "status": "completed",
+      "wordCount": 5893,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    },
+    {
+      "chapterNumber": 19,
+      "title": "枪挑龙渊",
+      "filePath": "第19章-枪挑龙渊.md",
+      "status": "completed",
+      "wordCount": 5165,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    },
+    {
+      "chapterNumber": 20,
+      "title": "长缨破晓",
+      "filePath": "第20章-长缨破晓.md",
+      "status": "completed",
+      "wordCount": 4558,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-11T09:10:25.665Z"
+      }
+    }
+  ]
+}

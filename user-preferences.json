@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-11T17:12:00+08:00",
+  "preferences": {
+    "favoriteGenres": ["东方玄幻"],
+    "preferredProtagonist": ["女性主角（独角戏）"],
+    "preferredPerspective": ["第三人称限制视角（跟随主角所见所感）"],
+    "preferredTone": ["热血燃爽 + 悬念紧凑"],
+    "typicalChapterCount": 20,
+    "styleReferences": ["《龙族》式热血群像、血脉燃感与青春反差", "花木兰式古代女将军飒爽气质"],
+    "dislikes": ["规则怪谈"],
+    "creationHistory": [
+      {
+        "novelName": "镇玄司最野新人：开局一杆断枪挑黑龙",
+        "genre": "东方玄幻",
+        "totalChapters": 20,
+        "totalWords": 112022,
+        "projectPath": "E:\\learn\\noval\\big\\.chinese-novelist\\20261211-163500-枪挑龙渊",
+        "completedAt": "2026-12-11T17:12:00+08:00"
+      }
+    ]
+  }
+}
